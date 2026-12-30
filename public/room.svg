@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 144" shape-rendering="crispEdges">
+<defs>
+<pattern id="wall" width="16" height="16" patternUnits="userSpaceOnUse"><path fill="#bce1ce" d="M0 0h16v16H0z"/><path fill="#c8e9d6" d="M0 0h8v16H0z"/></pattern>
+<pattern id="floor" width="84" height="24" patternUnits="userSpaceOnUse"><path fill="#f4c08f" d="M0 0h84v24H0z"/><path stroke="#d99270" fill="none" d="M0 0h84M0 12h84M15 0v12m42 0v12"/><path stroke="#ffdaaa" d="M0 2h84M0 14h84M30 8h15m20 10h10"/></pattern>
+</defs>
+<path fill="url(#wall)" d="M0 0h320v96H0z"/><path fill="url(#floor)" d="M0 96h320v48H0z"/>
+<path fill="#fff2ce" stroke="#ac765c" stroke-width="2" d="M-2 88h324v8H-2z"/>
+<g stroke="#805546" stroke-width="2">
+<path fill="#fff3d6" d="M24 13h74v57H24z"/><path fill="#88d7f4" d="M29 18h64v47H29z"/>
+<path fill="#ffdc73" stroke="none" d="M69 24h10v3h3v10h-3v3H69v-3h-3V27h3z"/>
+<path stroke="none" fill="white" d="M30 32h6v-4h5v-3h8v4h5v4h4v4H30zm40 17h5v-5h6v-3h7v4h4v6H70z"/>
+<path stroke="none" fill="#85bd86" d="M30 64V51h7v-5h9v4h7v5h15v4h10v-4h14v9z"/>
+<path stroke="#fff9df" stroke-width="3" d="M61 16v51M27 40h68"/>
+<path fill="#fff1ca" d="M19 68h84v5H19z"/>
+<path fill="#ff9990" d="M18 12h22v15h-4v10h-5v8h-4v6h4v10h3v10H18zm86 0H82v15h4v10h5v8h4v6h-4v10h-3v10h16z"/>
+<path fill="#ffc775" d="M13 9h96v5H13zM18 45h11v6H18zm75 0h11v6H93z"/>
+<path fill="#d79164" d="M226 46h75v6h-75zM233 52h5v7h-5zm56 0h5v7h-5z"/>
+<path fill="#ff9784" d="M234 26h7v20h-7z"/><path fill="#ffe584" d="M241 22h8v24h-8z"/><path fill="#83b7dc" d="M249 29h7v17h-7z"/>
+<path fill="#fff0bd" d="M270 32h18l-3 14h-12z"/>
+<path fill="#62b479" d="M277 32v-4h-9v-5h-4v-6h9v4h4v-9h7v12h4v-5h8v7h-4v3h-10v3z"/>
+<path fill="#bf835e" d="M237 78h49v27h-49z"/><path fill="#ffda92" d="M234 74h55v6h-55zM241 84h41v15h-41z"/><path d="M258 90h7v2h-7z"/>
+<path fill="#f89ba2" d="M40 91h10v3h4v4h3v9h-4v4H39v-3h-4V96h5z"/><path fill="none" d="M39 109l13-14m-16 9 12-12m4 18h11v-4h7v4h9"/>
+</g>
+<ellipse fill="#d48f6a" cx="160" cy="121" rx="78" ry="17"/>
+<ellipse fill="#fa9690" stroke="#9c5b53" stroke-width="2" cx="160" cy="118" rx="78" ry="17"/>
+<ellipse fill="#ffb5a3" stroke="#fff0ce" stroke-width="2" cx="160" cy="118" rx="70" ry="13"/>
+<ellipse fill="#dc8075" cx="160" cy="118" rx="30" ry="5"/>
+</svg>

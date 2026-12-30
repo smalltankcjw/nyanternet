@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #493535;
+  background:
+    radial-gradient(#eedfc4 1px, transparent 1.5px) 0 0/18px 18px,
+    #fff6e2;
+  font:
+    600 16px system-ui,
+    sans-serif;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+main {
+  width: min(92vw, 810px);
+  padding: 28px 0;
+}
+header,
+.profile,
+.xp,
+label,
+form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(25px, 4vw, 36px);
+  letter-spacing: -2px;
+}
+h1 span {
+  font-size: 0.8em;
+}
+header {
+  margin-bottom: 18px;
+}
+strong {
+  background: #ffe4a1;
+  padding: 7px 14px;
+  border: 2px solid;
+  border-radius: 24px;
+  font-size: 14px;
+}
+section {
+  border: 4px solid;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fffdf4;
+  box-shadow:
+    0 7px #493535,
+    0 15px #eddcbb;
+}
+.profile {
+  padding: 16px 5%;
+  flex-wrap: wrap;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 800;
+  padding: 0;
+}
+.name {
+  font-size: 22px;
+}
+input {
+  width: 9em;
+  border: 2px solid;
+  border-radius: 6px;
+  padding: 4px;
+}
+.xp {
+  font-size: 14px;
+}
+progress {
+  display: block;
+  width: 100%;
+  height: 15px;
+  appearance: none;
+  border: 2px solid #553d3a;
+  background: #f1e6d5;
+  border-radius: 9px;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #f1e6d5;
+}
+progress::-webkit-progress-value {
+  background: var(--bar, #b298ed);
+}
+progress::-moz-progress-bar {
+  background: var(--bar, #b298ed);
+}
+.xp progress {
+  width: clamp(55px, 14vw, 128px);
+  height: 12px;
+}
+.room {
+  background: center/cover url(/room.svg);
+  aspect-ratio: 320/144;
+  position: relative;
+  border-block: 3px solid;
+}
+.cat {
+  position: absolute;
+  width: 26%;
+  bottom: 14%;
+  left: 40%;
+  line-height: 0;
+  animation: breathe 2s infinite steps(2);
+  transform-origin: bottom;
+}
+.cat svg {
+  width: 100%;
+}
+.tail {
+  transform-origin: 16px 17px;
+  animation: wag 1.6s infinite alternate steps(4);
+}
+.bubble {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 2px solid;
+  padding: 0.5em 0.85em;
+  border-radius: 12px;
+  font-size: clamp(12px, 2.2vw, 18px);
+  white-space: nowrap;
+}
+.bubble:after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: white;
+  bottom: -7px;
+  left: 46%;
+  border: solid;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.move1 {
+  animation: jump 0.55s infinite alternate;
+}
+.move2,
+.move3 {
+  animation: none;
+  transform: scaleY(0.82);
+}
+.move0 {
+  animation: breathe 0.4s infinite;
+}
+@keyframes breathe {
+  50% {
+    transform: scaleY(0.95);
+  }
+}
+@keyframes wag {
+  to {
+    transform: rotate(-20deg);
+  }
+}
+@keyframes jump {
+  to {
+    transform: translateY(-20%) rotate(6deg);
+  }
+}
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 4% 5%;
+  gap: 5%;
+}
+.s0 {
+  --bar: #ffab49;
+  --bg: #ffe19a;
+}
+.s1 {
+  --bar: #fa8293;
+  --bg: #ffc2c7;
+}
+.s2 {
+  --bar: #57c4ac;
+  --bg: #a8e7d7;
+}
+label {
+  margin-bottom: 8px;
+}
+.stat button {
+  margin: 20px 0 5px;
+  background: var(--bg);
+  width: 100%;
+  padding: 12px 0;
+  border: 3px solid;
+  border-radius: 12px;
+  box-shadow: 0 4px;
+  font-size: clamp(14px, 2vw, 18px);
+}
+.stat button:hover {
+  filter: brightness(1.04);
+}
+.stat button:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+footer {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 30px;
+  color: #795f50;
+  word-break: keep-all;
+}
+@media (max-width: 560px) {
+  .room {
+    aspect-ratio: 1.65;
+  }
+  .cat {
+    width: 35%;
+    left: 36.5%;
+    bottom: 13%;
+  }
+  .controls {
+    gap: 4%;
+    padding: 6% 4%;
+    font-size: 14px;
+  }
+  .stat button span {
+    display: block;
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+  .xp {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .name {
+    font-size: 18px;
+  }
+  footer {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+  }
+}
